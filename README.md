@@ -28,7 +28,7 @@
 ---
 ### Explorations
 
-[Playable Prototype](https://playable-things.itch.io/)
+[Playable Prototypes](https://playable-things.itch.io/)
 
 Experimental playable games and AI-assisted prototypes exploring new mechanics and workflows.
 
