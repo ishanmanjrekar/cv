@@ -518,7 +518,7 @@ h2 {
    ========================================================================== */
 .impact-strip {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr) 1.28fr;
     gap: 1px;
     background: var(--border-hairline);
     border: 1px solid var(--border-hairline);
@@ -538,7 +538,7 @@ h2 {
 
 .impact-value {
     font-family: var(--font-serif);
-    font-size: 1.28rem;
+    font-size: clamp(1.08rem, 1.4vw, 1.22rem);
     font-weight: 500;
     color: var(--text-primary);
     line-height: 1.2;
@@ -553,7 +553,7 @@ h2 {
 
 .about-list {
     list-style: none;
-    max-width: 66ch;
+    width: 100%;
 }
 
 .about-list li {
@@ -565,6 +565,10 @@ h2 {
     border-bottom: 1px solid var(--border-subtle);
     color: var(--text-secondary);
     font-size: 0.98rem;
+}
+
+.about-list li span {
+    max-width: 66ch;
 }
 
 .about-list li:first-child {
@@ -925,148 +929,6 @@ h2 {
 }
 
 /* ==========================================================================
-   Print / PDF Styles (Clean Paper Output From Either Theme)
-   ========================================================================== */
-@media print {
-    :root,
-    :root[data-theme="dark"],
-    :root[data-theme="light"] {
-        --bg-body: #FFFFFF;
-        --bg-surface: #F7F5F0;
-        --bg-elevated: #FFFFFF;
-        --text-primary: #111111;
-        --text-secondary: #333333;
-        --text-muted: #555555;
-        --accent-primary: #7A2E12;
-        --accent-hover: #7A2E12;
-        --border-hairline: #DCD6CA;
-        --border-subtle: #E6E1D7;
-        --dot-subway: #D45016;
-        --dot-talking: #1473B5;
-        --dot-farmville: #256B28;
-        --dot-draw: #AD7008;
-        --dot-parking: #B22222;
-    }
-
-    .top-nav,
-    .scroll-progress,
-    .skip-link,
-    .back-to-top {
-        display: none !important;
-    }
-
-    body {
-        background: #FFFFFF !important;
-        color: #111111 !important;
-        font-size: 10pt;
-        line-height: 1.5;
-    }
-
-    .container {
-        max-width: 100%;
-        padding: 0;
-    }
-
-    .hero {
-        margin-bottom: 22px;
-    }
-
-    .masthead-bar {
-        margin-bottom: 16px;
-        padding-bottom: 8px;
-    }
-
-    .hero-grid {
-        grid-template-columns: 1fr 116px;
-        gap: 24px;
-    }
-
-    .profile-frame {
-        width: 116px;
-        padding: 4px;
-    }
-
-    h1 {
-        font-size: 2.2rem;
-    }
-
-    .tagline {
-        margin-bottom: 14px;
-    }
-
-    .chip {
-        padding: 4px 9px;
-        font-size: 0.78rem;
-    }
-
-    .editorial-section {
-        opacity: 1 !important;
-        transform: none !important;
-        grid-template-columns: 1fr;
-        gap: 14px;
-        padding-top: 18px;
-        margin-bottom: 22px;
-    }
-
-    .section-rail {
-        position: static;
-        display: flex;
-        align-items: baseline;
-        gap: 10px;
-    }
-
-    .section-index {
-        margin-bottom: 0;
-    }
-
-    .impact-strip {
-        grid-template-columns: repeat(4, 1fr);
-        margin-bottom: 16px;
-    }
-
-    .impact-stat {
-        padding: 10px 12px;
-    }
-
-    .experience-item,
-    .education-item {
-        grid-template-columns: 130px 1fr;
-        gap: 18px;
-        padding: 14px 0;
-    }
-
-    h2,
-    h3,
-    .exp-meta,
-    .game-line {
-        break-after: avoid;
-        page-break-after: avoid;
-    }
-
-    .impact-strip,
-    .exp-content li,
-    .milestone-callout,
-    .project-card,
-    .education-item {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-
-    .projects-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
-    .project-card {
-        padding: 14px;
-    }
-
-    a {
-        color: #111111;
-    }
-}
-
-/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 960px) {
@@ -1203,5 +1065,173 @@ h2 {
     .chip {
         padding: 7px 11px;
         font-size: 0.8rem;
+    }
+}
+
+/* ==========================================================================
+   Print / PDF Styles (Placed Last So Screen Breakpoints Never Override Print)
+   ========================================================================== */
+@media print {
+    :root,
+    :root[data-theme="dark"],
+    :root[data-theme="light"] {
+        --bg-body: #FFFFFF;
+        --bg-surface: #F7F5F0;
+        --bg-elevated: #FFFFFF;
+        --text-primary: #111111;
+        --text-secondary: #333333;
+        --text-muted: #555555;
+        --accent-primary: #7A2E12;
+        --accent-hover: #7A2E12;
+        --border-hairline: #DCD6CA;
+        --border-subtle: #E6E1D7;
+        --dot-subway: #D45016;
+        --dot-talking: #1473B5;
+        --dot-farmville: #256B28;
+        --dot-draw: #AD7008;
+        --dot-parking: #B22222;
+    }
+
+    .top-nav,
+    .scroll-progress,
+    .skip-link,
+    .back-to-top {
+        display: none !important;
+    }
+
+    body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        font-size: 9.8pt;
+        line-height: 1.48;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .hero {
+        margin-bottom: 16px;
+    }
+
+    .masthead-bar {
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr 104px;
+        gap: 20px;
+    }
+
+    .profile-frame {
+        order: 0;
+        width: 104px;
+        padding: 4px;
+    }
+
+    h1 {
+        font-size: 2.1rem;
+        margin-bottom: 4px;
+    }
+
+    .role {
+        font-size: 1.05rem;
+        margin-bottom: 4px;
+    }
+
+    .tagline {
+        margin-bottom: 10px;
+        font-size: 0.88rem;
+    }
+
+    .chip {
+        padding: 4px 8px;
+        font-size: 0.76rem;
+    }
+
+    .editorial-section {
+        opacity: 1 !important;
+        transform: none !important;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-top: 14px;
+        margin-bottom: 16px;
+    }
+
+    .section-rail {
+        position: static;
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+    }
+
+    .section-index {
+        margin-bottom: 0;
+    }
+
+    .impact-strip {
+        grid-template-columns: repeat(3, 1fr) 1.25fr;
+        margin-bottom: 12px;
+    }
+
+    .impact-stat {
+        padding: 9px 10px;
+    }
+
+    .impact-value {
+        font-size: 1.02rem;
+    }
+
+    .impact-label {
+        font-size: 0.72rem;
+    }
+
+    .about-list li {
+        padding: 6px 0;
+        font-size: 0.9rem;
+    }
+
+    .experience-item,
+    .education-item {
+        grid-template-columns: 130px 1fr;
+        gap: 16px;
+        padding: 12px 0;
+    }
+
+    .exp-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    h2,
+    h3,
+    .exp-meta,
+    .game-line {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .impact-strip,
+    .exp-content li,
+    .milestone-callout,
+    .project-card,
+    .education-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .project-card {
+        padding: 12px;
+    }
+
+    a {
+        color: #111111;
     }
 }
