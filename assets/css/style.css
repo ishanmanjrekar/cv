@@ -310,21 +310,6 @@ button:focus-visible {
     background: var(--highlight-bg);
 }
 
-.nav-link-external {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    color: var(--accent-primary);
-    border: 1px solid var(--border-color);
-    background: var(--highlight-bg);
-    font-weight: 600;
-}
-
-.nav-link-external:hover {
-    color: var(--accent-secondary);
-    border-color: var(--accent-primary);
-}
-
 .nav-actions {
     display: flex;
     align-items: center;
@@ -363,8 +348,6 @@ button:focus-visible {
     transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
 }
 
-.nav-link-external:hover .ext-icon,
-.chip-featured:hover .ext-icon,
 .project-card:hover .ext-icon {
     transform: translate(1.5px, -1.5px);
     opacity: 1;
@@ -522,17 +505,6 @@ h1 {
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
     background: var(--bg-card-hover);
-}
-
-.chip-featured {
-    border-color: var(--accent-primary);
-    background: var(--highlight-bg);
-    color: var(--accent-primary);
-    font-weight: 600;
-}
-
-.chip-featured:hover {
-    color: var(--accent-secondary);
 }
 
 /* Sections & Progressive Scroll Reveal */
@@ -848,11 +820,6 @@ h2::after {
     background: var(--bg-card-hover);
 }
 
-.project-card-featured {
-    border-color: var(--accent-primary);
-    background: linear-gradient(180deg, var(--highlight-bg), var(--bg-card));
-}
-
 .project-card h3 {
     font-family: var(--font-header);
     font-weight: 500;
@@ -1085,12 +1052,12 @@ footer p {
     .top-nav-inner {
         padding: 8px 12px;
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px 4px;
+        justify-content: space-between;
+        gap: 6px;
     }
 
     .nav-links {
-        display: contents;
+        gap: 2px;
     }
 
     .nav-actions {
@@ -1103,7 +1070,7 @@ footer p {
     }
 
     .nav-link {
-        padding: 5px 10px;
+        padding: 5px 9px;
         font-size: 0.78rem;
     }
 
@@ -1125,10 +1092,14 @@ footer p {
     }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 440px) {
+    .top-nav-inner {
+        justify-content: center;
+    }
+
     .nav-link {
         padding: 5px 8px;
-        font-size: 0.73rem;
+        font-size: 0.74rem;
     }
 
     .impact-strip {
@@ -1140,7 +1111,7 @@ footer p {
     }
 
     .impact-value {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
     }
 
     .chip {
