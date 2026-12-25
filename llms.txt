@@ -1,0 +1,31 @@
+# Ishan Manjrekar — Principal Game Designer
+
+> Principal Game Designer based in Copenhagen, Denmark, with 16+ years of experience designing free-to-play mobile and web games across titles with 5B+ cumulative installs, including Subway Surfers, My Talking Tom Friends, FarmVille 2, and Parking Frenzy 2.0.
+
+## Key Highlights
+- **Experience:** 16+ years in free-to-play mobile and web game design
+- **Scale:** Contributed to games with 5B+ cumulative installs
+- **Current Role:** Principal Designer at SYBO (Subway Surfers, 2022–Present)
+- **Recognition:** Winner, Best Live Ops — Pocket Gamer Mobile Games Awards 2022 (Subway Surfers core team)
+- **Focus Areas:** Structural game redesigns, seasonal live operations, meta-game systems, data-driven product KPIs, mentorship, and AI-assisted playable prototyping
+
+## Work Experience
+- **Principal Designer — SYBO (2022–Present, Copenhagen, Denmark):** Subway Surfers. Leading an end-to-end structural game redesign while sustaining seasonal live ops; design owner across multiple KPI-driving features; co-defining long-term vision; mentoring designers and PMs. Core team achieved peak DAU/revenue days, sustained retention/engagement growth, #1 most downloaded game rankings, and Best Live Ops (Pocket Gamer Mobile Games Awards 2022).
+- **Senior Game Designer — SYBO (2021–2022, Copenhagen, Denmark):** Subway Surfers (4B+ lifetime installs). Meta features, seasonal live operations, and structured team documentation/meeting systems.
+- **Game Designer — Outfit7 (2018–2021, Ljubljana, Slovenia):** Vision-holder/PO for new IP prototyping; design oversight for externally developed games; major updates for My Talking Angela & My Talking Tom 2 (1B+ combined installs); live-ops setup for a Tamagotchi-genre title; core features for My Talking Tom Friends (100M installs in month 1).
+- **Game Designer — Zynga (2016–2018, Bengaluru, India):** FarmVille 2. Short- and long-term cadence features, live events, and cross-disciplinary product decisions.
+- **Associate Game Designer — Zynga (2014–2016, Bengaluru, India):** FarmVille 2 (game optimizations & weekly cadence) and Draw Something (day-to-day cadence & Speed Guess Something launch).
+- **Game Designer — Games2Win (2011–2014, Mumbai, India):** Led mobile game design team; Parking Frenzy 2.0 (#1 iOS App worldwide, 2012); shipped 10+ casual titles across iOS, Android, Kindle, and Windows Phone.
+- **Junior Game Designer — Synqua Games (2010–2011, Mumbai, India):** Concepted and produced mobile games based on popular IP for Nokia Ovi Store.
+
+## Explorations & Links
+- [Playable Prototypes (itch.io)](https://playable-things.itch.io/): Experimental playable games and AI-assisted prototypes
+- [Game Design Bites (Substack)](https://gamedesignbites.substack.com/): Game design insights newsletter
+- [ADPList Mentorship](https://adplist.org/mentors/ishan-manjrekar): Free 1:1 mentorship in mobile games, UX, and game design
+- [Playstyle Podcast (Spotify)](https://open.spotify.com/show/221CFUws5rNA89puX4i3Gh): Conversations with players about games
+- [LinkedIn](https://www.linkedin.com/in/ishanmanjrekar)
+- [GitHub](https://github.com/ishanmanjrekar)
+- [PDF Resume](https://drive.google.com/file/d/1nD5x4G0XqnOIN0USOBdEd49ZjOta0dTI/view)
+
+## Education
+- **B.A. (Hons.) Digital Media — Game Design (2007–2010):** Image College of Arts, Animation, and Technology (Chennai, India), affiliated with the University of Wales, UK.
