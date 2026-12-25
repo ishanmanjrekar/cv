@@ -155,7 +155,7 @@ body {
     color: var(--text-primary);
     font-family: var(--font-main);
     line-height: var(--line-height);
-    overflow-x: hidden;
+    overflow-x: clip;
     transition: background-color 0.35s ease, color 0.35s ease;
     min-height: 100vh;
     position: relative;
@@ -403,6 +403,7 @@ button:focus-visible {
 
 /* Main Container */
 .container {
+    width: 100%;
     max-width: 850px;
     margin: 0 auto;
     padding: 56px 24px 88px 24px;
@@ -416,12 +417,15 @@ button:focus-visible {
     text-align: center;
     margin-bottom: 72px;
     gap: 24px;
+    min-width: 0;
 }
 
 .header-info {
     display: flex;
     flex-direction: column;
     align-items: center;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .profile-container {
@@ -583,6 +587,7 @@ h2::after {
     flex-direction: column;
     gap: 4px;
     box-shadow: var(--shadow-sm);
+    min-width: 0;
 }
 
 .impact-value {
@@ -929,6 +934,26 @@ footer p {
         --accent-secondary: #3d2814;
         --border-color: #d8d4ce;
         --highlight-bg: #f5f2ed;
+
+        --badge-subway-bg: #fff3eb;
+        --badge-subway-text: #8a3500;
+        --badge-subway-border: #e5b394;
+
+        --badge-talking-bg: #edf7fe;
+        --badge-talking-text: #0a4e82;
+        --badge-talking-border: #9ecbeb;
+
+        --badge-farmville-bg: #edf7ee;
+        --badge-farmville-text: #1b521f;
+        --badge-farmville-border: #a2cfa5;
+
+        --badge-draw-bg: #fef7e8;
+        --badge-draw-text: #704200;
+        --badge-draw-border: #e6c68a;
+
+        --badge-parking-bg: #fdeeee;
+        --badge-parking-text: #8a1616;
+        --badge-parking-border: #e6a3a3;
     }
 
     .mesh-bg,
@@ -951,6 +976,7 @@ footer p {
     }
 
     .hero {
+        display: flex;
         flex-direction: row;
         text-align: left;
         margin-bottom: 24px;
@@ -984,13 +1010,16 @@ footer p {
     }
 
     h2,
-    h3 {
+    h3,
+    .exp-header,
+    .exp-location,
+    .game-line {
         break-after: avoid;
         page-break-after: avoid;
     }
 
     .impact-strip,
-    .experience-item,
+    .exp-content li,
     .project-card,
     .education-item {
         break-inside: avoid;
@@ -1054,37 +1083,32 @@ footer p {
 
 @media (max-width: 640px) {
     .top-nav-inner {
-        padding: 8px 16px;
+        padding: 8px 12px;
         flex-wrap: wrap;
-        gap: 8px;
+        justify-content: center;
+        gap: 6px 4px;
     }
 
     .nav-links {
-        order: 2;
-        width: 100%;
-        justify-content: flex-start;
-        overflow-x: auto;
-        flex-wrap: nowrap;
-        scrollbar-width: none;
-        padding-bottom: 2px;
-    }
-
-    .nav-links::-webkit-scrollbar {
-        display: none;
+        display: contents;
     }
 
     .nav-actions {
-        order: 1;
-        margin-left: auto;
+        gap: 6px;
+    }
+
+    .icon-btn {
+        width: 34px;
+        height: 34px;
     }
 
     .nav-link {
-        padding: 6px 11px;
+        padding: 5px 10px;
         font-size: 0.78rem;
     }
 
     .container {
-        padding: 36px 20px 72px 20px;
+        padding: 32px 16px 72px 16px;
     }
 
     .exp-header {
@@ -1093,30 +1117,34 @@ footer p {
     }
 
     .timeline {
-        padding-left: 26px;
+        padding-left: 24px;
     }
 
     .experience-item::before {
-        left: -26px;
+        left: -24px;
     }
 }
 
 @media (max-width: 400px) {
     .nav-link {
-        padding: 5px 9px;
-        font-size: 0.74rem;
+        padding: 5px 8px;
+        font-size: 0.73rem;
+    }
+
+    .impact-strip {
+        gap: 10px;
     }
 
     .impact-stat {
-        padding: 14px 12px;
+        padding: 12px 10px;
     }
 
     .impact-value {
-        font-size: 1.25rem;
+        font-size: 1.2rem;
     }
 
     .chip {
-        padding: 8px 14px;
-        font-size: 0.8rem;
+        padding: 7px 12px;
+        font-size: 0.78rem;
     }
 }
